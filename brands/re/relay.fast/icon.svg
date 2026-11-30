@@ -1,0 +1,22 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">relay.fast mark</title>
+  <desc id="desc">A monochrome routing mark for relay.fast.</desc>
+  <style>
+    .canvas { fill: #f4f4f3; }
+    .tile { fill: #ffffff; stroke: #e5e5e1; }
+    .route { stroke: #34363a; }
+    .route-soft { stroke: #9a9da2; }
+    .node { fill: #ffffff; stroke: #34363a; }
+  </style>
+  <rect class="canvas" width="512" height="512" rx="112"/>
+  <rect class="tile" x="74" y="74" width="364" height="364" rx="88" stroke-width="2"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path class="route-soft" d="M152 174H208" stroke-width="14" opacity="0.28"/>
+    <path class="route-soft" d="M304 338H360" stroke-width="14" opacity="0.28"/>
+    <path class="route" d="M170 174H284C308.301 174 328 193.699 328 218C328 242.301 308.301 262 284 262H228C203.699 262 184 281.699 184 306C184 330.301 203.699 350 228 350H342" stroke-width="22"/>
+  </g>
+  <circle class="node" cx="170" cy="174" r="20" stroke-width="10"/>
+  <circle class="node" cx="328" cy="218" r="20" stroke-width="10"/>
+  <circle class="node" cx="184" cy="306" r="20" stroke-width="10"/>
+  <circle class="node" cx="342" cy="350" r="20" stroke-width="10"/>
+</svg>
