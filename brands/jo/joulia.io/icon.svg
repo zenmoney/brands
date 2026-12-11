@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <style>
+    /* Light browser/OS theme: black mark. The rasterised PNG/ICO fallbacks
+       bake in this default; only the SVG itself reacts to the theme. */
+    path { stroke: #000000; }
+    @media (prefers-color-scheme: dark) {
+      path { stroke: #ffffff; }
+    }
+  </style>
+  <g stroke="#000000" transform="translate(16 64.92) scale(0.76433)" fill="none" stroke-width="31.4" stroke-miterlimit="10">
+    <path d="M182.359 13L206.507 278.04"/>
+    <path d="M315.191 201.503L73.7188 89.5938"/>
+    <path d="M164.458 433.513C103.334 444.489 55.0879 435.513 34.8921 404.194C-4.524 343.166 77.3814 220.183 217.826 129.592C248.997 109.445 280.462 92.6147 310.951 79.2969"/>
+    <path d="M445.678 476.874L421.531 211.785"/>
+    <path d="M312.912 288.379L554.384 400.288"/>
+    <path d="M463.597 56.363C524.721 45.3867 572.967 54.3628 593.162 85.6817C632.579 146.71 550.673 269.692 410.229 360.283C379.057 380.431 347.592 397.261 317.104 410.579"/>
+  </g>
+</svg>
