@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34.5 34.5">
+    <defs><style>.c { fill: #e30016; fill-rule: evenodd; }</style></defs>
+    <g>
+        <path class="c" d="M17.3.3a17,17,0,1,1-17,17A17,17,0,0,1,17.3.3Zm0,3.08A13.92,13.92,0,1,1,3.38,17.3,13.92,13.92,0,0,1,17.3,3.38Z"/>
+        <path class="c" d="M28.34,11.45V23H25.89V11.45Z"/>
+        <path class="c" d="M23.94,11.45V23H21.49V11.45Z"/>
+        <path class="c" d="M19.54,11.45V23H17.09V11.45Z"/>
+        <path class="c" d="M8.88,11.45H6.43V23H8.88V15.21l3.33,5,2.93-4.42V12l-2.93,4.43Z"/>
+    </g>
+</svg>
