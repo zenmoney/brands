@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
+<!-- Cyanotype tab mark: pure-black void with square-pixel stars, hard #44CFFF planet rim,
+     Bayer-dithered purple limb mass (#A86AF4 checker on #553584). Drawn on a 16x16
+     grid with crispEdges so the staircase stays pixel-sharp at native favicon size.
+     PNG/ICO siblings are integer upscales of this grid. -->
+<defs>
+<pattern id="d" width="2" height="2" patternUnits="userSpaceOnUse">
+<rect width="1" height="1" fill="#A86AF4"/><rect x="1" y="1" width="1" height="1" fill="#A86AF4"/>
+</pattern>
+<clipPath id="m"><rect x="14" y="0" width="2" height="1"/><rect x="13" y="1" width="3" height="1"/><rect x="12" y="2" width="4" height="1"/><rect x="11" y="3" width="5" height="1"/><rect x="10" y="4" width="6" height="1"/><rect x="9" y="5" width="7" height="1"/><rect x="8" y="6" width="8" height="1"/><rect x="7" y="7" width="9" height="1"/><rect x="6" y="8" width="10" height="1"/><rect x="5" y="9" width="11" height="1"/><rect x="4" y="10" width="12" height="1"/><rect x="3" y="11" width="13" height="1"/><rect x="2" y="12" width="14" height="1"/><rect x="1" y="13" width="15" height="1"/><rect x="0" y="14" width="16" height="1"/><rect x="0" y="15" width="16" height="1"/></clipPath>
+</defs>
+<rect width="16" height="16" fill="#000000"/>
+<g clip-path="url(#m)"><rect width="16" height="16" fill="#553584"/><rect width="16" height="16" fill="url(#d)"/></g>
+<rect x="11" y="0" width="3" height="1" fill="#44CFFF"/><rect x="10" y="1" width="3" height="1" fill="#44CFFF"/><rect x="9" y="2" width="3" height="1" fill="#44CFFF"/><rect x="8" y="3" width="3" height="1" fill="#44CFFF"/><rect x="7" y="4" width="3" height="1" fill="#44CFFF"/><rect x="6" y="5" width="3" height="1" fill="#44CFFF"/><rect x="5" y="6" width="3" height="1" fill="#44CFFF"/><rect x="4" y="7" width="3" height="1" fill="#44CFFF"/><rect x="3" y="8" width="3" height="1" fill="#44CFFF"/><rect x="2" y="9" width="3" height="1" fill="#44CFFF"/><rect x="1" y="10" width="3" height="1" fill="#44CFFF"/><rect x="0" y="11" width="3" height="1" fill="#44CFFF"/><rect x="0" y="12" width="2" height="1" fill="#44CFFF"/><rect x="0" y="13" width="1" height="1" fill="#44CFFF"/>
+<rect x="12" y="1" width="1" height="1" fill="#F4FBFF"/><rect x="3" y="2" width="1" height="1" fill="#F4FBFF"/><rect x="9" y="4" width="1" height="1" fill="#F4FBFF"/><rect x="5" y="7" width="1" height="1" fill="#F4FBFF"/>
+</svg>
