@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2026 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="24.4199mm" height="24.384mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 450.92 450.26"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil0 {fill:none}
+    .fil2 {fill:#229CE2}
+    .fil1 {fill:#229CE2;fill-rule:nonzero}
+   ]]>
+  </style>
+ </defs>
+ <g id="Слой_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_1482897655216">
+   <rect class="fil0" x="0.66" width="450.26" height="450.26"/>
+   <g>
+    <polygon class="fil1" points="66.22,167.04 66.22,209.2 30.37,209.2 30.37,167.04 -0,167.04 -0,283.22 30.37,283.22 30.37,236.58 66.22,236.58 66.22,283.22 96.6,283.22 96.6,167.04 "/>
+    <polygon class="fil1" points="126.31,167.04 126.31,283.22 200.33,283.22 200.33,256.83 155.85,256.83 155.85,236.42 195.35,236.42 195.35,210.03 155.85,210.03 155.85,193.59 198.84,193.59 198.84,167.04 "/>
+    <path class="fil2" d="M255.6 233.92l21.24 0c16.27,0 16.43,22.74 0,22.74l-21.24 0 0 -22.74zm-29.71 -66.89l0 116.18 51.12 0c55.6,-0.17 55.6,-75.52 0,-75.52l-21.41 0 0 -14.11 53.78 0 0 -26.56 -83.49 0z"/>
+    <path class="fil2" d="M365.55 225.07c0,-40.29 56.11,-40.29 56.11,0 0,40.61 -56.11,40.61 -56.11,0zm85.37 0c0,-77.38 -114.78,-77.38 -114.78,0 0,77.54 114.78,77.54 114.78,0z"/>
+   </g>
+  </g>
+ </g>
+</svg>
