@@ -1,0 +1,15 @@
+<!-- Фавиконка Ecotravel: фирменное разноцветное кольцо из логотипа и солнце в центре.
+     Цвета взяты из логотипа (logo_ecotravel-single.svg). Кольцо собрано из восьми дуг,
+     потому что SVG не умеет конический градиент. -->
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="16" height="16" rx="3" fill="#FFFFFF"/>
+<path d="M7.85 2.40A5.6 5.6 0 0 1 12.06 4.15" stroke="#CED600" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M11.85 3.94A5.6 5.6 0 0 1 13.60 8.15" stroke="#009FE3" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M13.60 7.85A5.6 5.6 0 0 1 11.85 12.06" stroke="#0060AC" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M12.06 11.85A5.6 5.6 0 0 1 7.85 13.60" stroke="#A41781" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M8.15 13.60A5.6 5.6 0 0 1 3.94 11.85" stroke="#E6007E" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M4.15 12.06A5.6 5.6 0 0 1 2.40 7.85" stroke="#EF7D00" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M2.40 8.15A5.6 5.6 0 0 1 4.15 3.94" stroke="#F7A700" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M3.94 4.15A5.6 5.6 0 0 1 8.15 2.40" stroke="#7AB929" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<circle cx="8" cy="8" r="2.5" fill="#F7A700"/>
+</svg>
